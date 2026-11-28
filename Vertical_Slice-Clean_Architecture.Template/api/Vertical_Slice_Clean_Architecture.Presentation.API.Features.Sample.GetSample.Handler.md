@@ -3,7 +3,7 @@
 Namespace: [Vertical\_Slice\_Clean\_Architecture.Presentation.API.Features.Sample](Vertical\_Slice\_Clean\_Architecture.Presentation.API.Features.Sample.md)  
 Assembly: Vertical\-Slice\_Clean\-Architecture.Presentation.API.dll  
 
-Runs the query against [QueryDbContext](Vertical_Slice_Clean_Architecture.Infrastructure.Persistence.Contexts.QueryDbContext.md).
+Runs the query against [IQueryDbContext](Vertical_Slice_Clean_Architecture.Infrastructure.Persistence.Contexts.IQueryDbContext.md).
 
 ```csharp
 public sealed class GetSample.Handler : ISliceHandler
@@ -29,17 +29,17 @@ public sealed class GetSample.Handler : ISliceHandler
 
 ## Constructors
 
-### <a id="Vertical_Slice_Clean_Architecture_Presentation_API_Features_Sample_GetSample_Handler__ctor_Vertical_Slice_Clean_Architecture_Infrastructure_Persistence_Contexts_QueryDbContext_"></a> Handler\(QueryDbContext\)
+### <a id="Vertical_Slice_Clean_Architecture_Presentation_API_Features_Sample_GetSample_Handler__ctor_Vertical_Slice_Clean_Architecture_Infrastructure_Persistence_Contexts_IQueryDbContext_"></a> Handler\(IQueryDbContext\)
 
-Runs the query against [QueryDbContext](Vertical_Slice_Clean_Architecture.Infrastructure.Persistence.Contexts.QueryDbContext.md).
+Runs the query against [IQueryDbContext](Vertical_Slice_Clean_Architecture.Infrastructure.Persistence.Contexts.IQueryDbContext.md).
 
 ```csharp
-public Handler(QueryDbContext db)
+public Handler(IQueryDbContext db)
 ```
 
 #### Parameters
 
-`db` [QueryDbContext](Vertical\_Slice\_Clean\_Architecture.Infrastructure.Persistence.Contexts.QueryDbContext.md)
+`db` [IQueryDbContext](Vertical\_Slice\_Clean\_Architecture.Infrastructure.Persistence.Contexts.IQueryDbContext.md)
 
 The read-side database context.
 

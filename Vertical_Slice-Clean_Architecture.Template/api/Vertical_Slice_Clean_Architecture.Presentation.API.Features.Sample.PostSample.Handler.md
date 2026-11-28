@@ -3,7 +3,8 @@
 Namespace: [Vertical\_Slice\_Clean\_Architecture.Presentation.API.Features.Sample](Vertical\_Slice\_Clean\_Architecture.Presentation.API.Features.Sample.md)  
 Assembly: Vertical\-Slice\_Clean\-Architecture.Presentation.API.dll  
 
-Adds the sample through [CommandDbContext](Vertical_Slice_Clean_Architecture.Infrastructure.Persistence.Contexts.CommandDbContext.md).
+Checks the email through [IQueryDbContext](Vertical_Slice_Clean_Architecture.Infrastructure.Persistence.Contexts.IQueryDbContext.md) and adds the sample through
+[ICommandDbContext](Vertical_Slice_Clean_Architecture.Infrastructure.Persistence.Contexts.ICommandDbContext.md), which cannot query.
 
 ```csharp
 public sealed class PostSample.Handler : ISliceHandler
@@ -29,17 +30,22 @@ public sealed class PostSample.Handler : ISliceHandler
 
 ## Constructors
 
-### <a id="Vertical_Slice_Clean_Architecture_Presentation_API_Features_Sample_PostSample_Handler__ctor_Vertical_Slice_Clean_Architecture_Infrastructure_Persistence_Contexts_CommandDbContext_"></a> Handler\(CommandDbContext\)
+### <a id="Vertical_Slice_Clean_Architecture_Presentation_API_Features_Sample_PostSample_Handler__ctor_Vertical_Slice_Clean_Architecture_Infrastructure_Persistence_Contexts_IQueryDbContext_Vertical_Slice_Clean_Architecture_Infrastructure_Persistence_Contexts_ICommandDbContext_"></a> Handler\(IQueryDbContext, ICommandDbContext\)
 
-Adds the sample through [CommandDbContext](Vertical_Slice_Clean_Architecture.Infrastructure.Persistence.Contexts.CommandDbContext.md).
+Checks the email through [IQueryDbContext](Vertical_Slice_Clean_Architecture.Infrastructure.Persistence.Contexts.IQueryDbContext.md) and adds the sample through
+[ICommandDbContext](Vertical_Slice_Clean_Architecture.Infrastructure.Persistence.Contexts.ICommandDbContext.md), which cannot query.
 
 ```csharp
-public Handler(CommandDbContext db)
+public Handler(IQueryDbContext queryDb, ICommandDbContext commandDb)
 ```
 
 #### Parameters
 
-`db` [CommandDbContext](Vertical\_Slice\_Clean\_Architecture.Infrastructure.Persistence.Contexts.CommandDbContext.md)
+`queryDb` [IQueryDbContext](Vertical\_Slice\_Clean\_Architecture.Infrastructure.Persistence.Contexts.IQueryDbContext.md)
+
+The read-side database context.
+
+`commandDb` [ICommandDbContext](Vertical\_Slice\_Clean\_Architecture.Infrastructure.Persistence.Contexts.ICommandDbContext.md)
 
 The write-side database context.
 
@@ -72,6 +78,7 @@ with a problem body if another sample already has the email address.
 
 #### Remarks
 
-Two requests racing with the same email can both pass the check; the unique index on
-<code>Email</code> then rejects the second save.
+The check reads from the query database. When that is a replica it can lag behind the command
+database, and two requests racing with the same email can both pass it; in either case the
+unique index on <code>Email</code> rejects the second save.
 
