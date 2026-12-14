@@ -35,13 +35,13 @@ Vertical slice for <code>POST /Sample</code>: creates a sample.
 
 The request for this slice.
 
- [PostSample.Response](Vertical\_Slice\_Clean\_Architecture.Presentation.API.Features.Sample.PostSample.Response.md)
-
-The response body returned on success.
-
  [GetSample.Response](Vertical\_Slice\_Clean\_Architecture.Presentation.API.Features.Sample.GetSample.Response.md)
 
 The response body returned when the sample is found.
+
+ [PostSample.Response](Vertical\_Slice\_Clean\_Architecture.Presentation.API.Features.Sample.PostSample.Response.md)
+
+The response body returned on success.
 
  [PostSample.Validator](Vertical\_Slice\_Clean\_Architecture.Presentation.API.Features.Sample.PostSample.Validator.md)
 

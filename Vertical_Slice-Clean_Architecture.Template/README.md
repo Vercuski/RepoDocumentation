@@ -40,6 +40,7 @@ in the source code. Entry points by layer:
 
 ### All namespaces
 
+- [Projects](api/Projects.md)
 - [Vertical\_Slice\_Clean\_Architecture.Domain.Abstractions](api/Vertical_Slice_Clean_Architecture.Domain.Abstractions.md)
 - [Vertical\_Slice\_Clean\_Architecture.Domain.Entities](api/Vertical_Slice_Clean_Architecture.Domain.Entities.md)
 - [Vertical\_Slice\_Clean\_Architecture.Infrastructure](api/Vertical_Slice_Clean_Architecture.Infrastructure.md)
@@ -51,6 +52,7 @@ in the source code. Entry points by layer:
 - [Vertical\_Slice\_Clean\_Architecture.Infrastructure.Versioning](api/Vertical_Slice_Clean_Architecture.Infrastructure.Versioning.md)
 - [Vertical\_Slice\_Clean\_Architecture.Presentation.API.Common](api/Vertical_Slice_Clean_Architecture.Presentation.API.Common.md)
 - [Vertical\_Slice\_Clean\_Architecture.Presentation.API.Features.Sample](api/Vertical_Slice_Clean_Architecture.Presentation.API.Features.Sample.md)
+- [Vertical\_Slice\_Clean\_Architecture.ServiceDefaults](api/Vertical_Slice_Clean_Architecture.ServiceDefaults.md)
 
 Source, build instructions, and versioning details are in the
 [repository README](https://github.com/Vercuski/Vertical_Slice-Clean_Architecture.Template#readme).
