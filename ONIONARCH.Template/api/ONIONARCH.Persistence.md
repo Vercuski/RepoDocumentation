@@ -24,6 +24,6 @@
 
 Composition-root extensions that register the Persistence layer: configuration options,
 the database provider for each side of the CQRS split (resolved from the providers the host
-registers in a [DatabaseProviderRegistry](ONIONARCH.Persistence.Providers.DatabaseProviderRegistry.md)), and both the Dapper and EF Core
-implementations of the Application-layer persistence ports.
+registers in a [DatabaseProviderRegistry](ONIONARCH.Persistence.Providers.DatabaseProviderRegistry.md)), both the Dapper and EF Core
+implementations of the Application-layer persistence ports, and the database health check.
 

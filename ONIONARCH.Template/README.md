@@ -56,6 +56,15 @@ in the source code. Entry points by layer:
 - [ONIONARCH.Presentation.Web.Components](api/ONIONARCH.Presentation.Web.Components.md)
 - [ONIONARCH.Presentation.Web.Components.Layout](api/ONIONARCH.Presentation.Web.Components.Layout.md)
 - [ONIONARCH.Presentation.Web.Components.Pages](api/ONIONARCH.Presentation.Web.Components.Pages.md)
+- [ONIONARCH.ServiceDefaults](api/ONIONARCH.ServiceDefaults.md)
+- [ONIONARCH.Tests.ApplicationTests](api/ONIONARCH.Tests.ApplicationTests.md)
+- [ONIONARCH.Tests.ArchitectureTests](api/ONIONARCH.Tests.ArchitectureTests.md)
+- [ONIONARCH.Tests.InfrastructureTests](api/ONIONARCH.Tests.InfrastructureTests.md)
+- [ONIONARCH.Tests.PersistenceTests](api/ONIONARCH.Tests.PersistenceTests.md)
+- [ONIONARCH.Tests.PresentationTests.Api](api/ONIONARCH.Tests.PresentationTests.Api.md)
+- [ONIONARCH.Tests.PresentationTests.ConsoleHost](api/ONIONARCH.Tests.PresentationTests.ConsoleHost.md)
+- [ONIONARCH.Tests.PresentationTests.Web](api/ONIONARCH.Tests.PresentationTests.Web.md)
+- [Projects](api/Projects.md)
 
 Source, build instructions, and versioning details are in the
 [repository README](https://github.com/Vercuski/ONIONARCH.Template#readme).
