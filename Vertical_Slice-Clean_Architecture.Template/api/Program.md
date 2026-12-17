@@ -1,7 +1,7 @@
 # <a id="Program"></a> Class Program
 
 Namespace:   
-Assembly: Vertical\-Slice\_Clean\-Architecture.Presentation.API.dll, Vertical\-Slice\_Clean\-Architecture.AppHost.dll  
+Assembly: Vertical\-Slice\_Clean\-Architecture.AppHost.dll, Vertical\-Slice\_Clean\-Architecture.Presentation.API.dll  
 
 Auto-generated public partial Program class for top-level statement apps.
 
